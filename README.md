@@ -93,8 +93,9 @@ return DIVIDE(revcw,revpw,0)-1
 - **Mumbai and Delhi top performing cities** — Contribute highest share of total network revenue
 
 
-## Tools & Technologies
-- Power BI (PL 300 Certified)
+## Tools Used
+- Power BI (PL-300 Certified)
+- Microsoft Co-pilot (AB-730 Certified)
 
 
 ## License
